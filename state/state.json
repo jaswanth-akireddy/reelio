@@ -1,6 +1,6 @@
 {
- "stage": "await_pick",
- "tg_offset": 437498533,
+ "stage": "await_script",
+ "tg_offset": 437498534,
  "ideas": [
   {
    "topic": "Brake fluid boils",
@@ -70,302 +70,288 @@
  ],
  "date": "2026-11-27",
  "idea": {
-  "topic": "Brake pumping myth with ABS",
-  "angle": "Old advice to pump the brake makes an ABS car worse. ABS already pumps about 15 times a second, so you should press hard and hold. Verify the exact pulse rate against a manufacturer source before scripting.",
-  "hook_line_en": "Who told you to pump the brake? In an ABS car, that's wrong.",
+  "topic": "Tyre expiry date",
+  "angle": "A tyre with deep tread can still be dangerous once it is 5-6 years old, because the rubber hardens and loses grip. The 4-digit date code on the sidewall tells you its age.",
+  "hook_line_en": "Your tyre has a secret date stamped on it, and it may already be expired.",
   "scores": {
    "hook": 8,
    "curiosity": 8,
-   "fit_3d": 9,
+   "fit_3d": 7,
    "shareability": 8
   },
-  "why": "Almost every Telugu driver was taught to pump the brakes by an uncle or a driving school, and this tells them that habit can hurt them.",
-  "total": 33
+  "why": "They can go and check their own car in 10 seconds. It is a hidden fact on something they own, so it is easy to share in the family group.",
+  "total": 31
  },
  "release": "video-45026544339",
  "plan": {
   "facts": [
    {
-    "claim": "Manufacturer pulse rates differ. Bosch says its ABS can reduce and rebuild brake pressure up to 40 times a second when a wheel is about to lock. A BMW ABS training document gives 2 to 15 pulses per second. HowStuffWorks says some systems cycle up to 15 times a second. So '15 a second' is a typical upper figure, not an exact universal one. The script says 'up to 15, some systems even more', not 'exactly 15'. I could not open the Bosch page directly, so the 40 figure comes from the search snippet. Re-check it before publishing.",
-    "source": "https://bosch-mobility.com/en/solutions/driving-safety/antilock-braking-system/"
+    "claim": "The last 4 digits of the DOT code give the manufacture date: first two digits are the week, last two are the year. For example, 1116 means week 11 of 2016. Tyres made before 2000 use a 3-digit code.",
+    "source": "https://ag-safety.extension.org/?p=391"
    },
    {
-    "claim": "BMW technical training document on ABS fundamentals: the pulsing rate is 2-15 times per second.",
-    "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST056%20Chassis%20Dynamics%20%28Archive%201%29/02%2520ABS%2520Fundamentals%25201-20-03.pdf"
+    "claim": "Apollo Tyres India says the rubber hardens over time and loses flexibility and grip, with less traction especially in wet conditions. Oxygen, heat, UV and ozone drive the ageing.",
+    "source": "https://www.apollotyres.com/en-in/stories/blogs/tyre-guides/why-tyre-age-important/"
    },
    {
-    "claim": "Some ABS systems can cycle up to 15 times per second.",
-    "source": "https://science.howstuffworks.com/anti-lock-brake.htm"
+    "claim": "Apollo's own blog puts the replacement window at about 5-6 years from the manufacture date, and says visible sidewall cracks mean replace now. Another Apollo page gives 6 years as the expiry (manufacture date + 6) and 10 years as a general upper estimate.",
+    "source": "https://www.apollotyres.com/en-in/stories/blogs/tyre-guides/car-tyres-expiry-date/"
    },
    {
-    "claim": "Honda owner's manual: never pump the brake pedal. The pedal may pulsate slightly when ABS is working.",
-    "source": "https://www.honda.ca/Content/ownermanuals/htmlPublication/a7354496a48d4610286a7a2f261086de020a____/20180926/GUID-B610DADA-3A66-4AF0-A725-B34217550F94.html"
+    "claim": "Kia's owner's manual recommends replacing tyres after about 6 years of normal service, even if the tread looks fine. Hot climates and heavy loads can speed up the ageing.",
+    "source": "https://www.kia.com/content/dam/kia2/in/en/content/new-seltos-manual/topics/t00676.html"
    },
    {
-    "claim": "Nissan Juke 2024 owner's manual: apply firm, steady pressure and do not pump the brakes. Pumping may increase stopping distance.",
-    "source": "https://www.nissan.ie/ownership/car-owner-manual/manuals/iom/juke/0f16/e1/2024/using-system-1.shtml"
+    "claim": "In India, an MRF code of 5018 means the 50th week of 2018. Apollo and other brands use the same week-and-year format.",
+    "source": "https://www.apollotyres.com/en-in/stories/blogs/tyre-guides/how-old-should-tyres-be-before-replacement"
    },
    {
-    "claim": "Mazda CX-3 owner's manual: slight pedal vibration and chattering noise are normal. Keep the pedal pressed without pumping.",
-    "source": "https://owners-manual.mazda.com/gen/en/2016/cx-3_en/contents/05060100.html"
+    "claim": "US regulators suggest about 6 years but do not require an expiry date to be printed. The tyre industry says calendar age alone cannot predict a tyre's life. Continental and Michelin suggest a 10-year limit with annual inspections after year 5. (Secondary source: CBS summary.)",
+    "source": "https://www.cbsnews.com/amp/texas/news/tires-display-birth-dates-expiration-dates"
    },
    {
-    "claim": "Lexus RX300 manual: hold the brake pedal down firmly and do not pump it.",
-    "source": "https://www.manualslib.com/manual/1724886/Lexus-Rx300.html?page=198"
-   },
-   {
-    "claim": "Mechanism: wheel speed sensors feed the ECU. When a wheel is about to lock, the hydraulic unit's valves hold, release and reapply pressure faster than a driver can.",
-    "source": "https://science.howstuffworks.com/anti-lock-brake.htm"
+    "claim": "ETRTO treats tyres as new for 5 years from the manufacture date. This is cited by a secondary guide, so the script should soften it or leave it out.",
+    "source": "https://www.startrescue.co.uk/breakdown-cover/motoring-advice/safety-and-security/tyre-wear-can-tyres-expire-before-they-wear-out"
    }
   ],
   "hooks": [
    {
-    "type": "shocking number",
-    "line_en": "Your car pumps the brake up to 15 times a second.",
-    "line_tenglish": "Mee car brake ni second ki 15 saarlu varaku pump chestundi.",
+    "type": "visual shock",
+    "line_en": "This tyre has full tread. It's still a time bomb.",
+    "line_tenglish": "Ee tyre ki full tread undi. Kaani idhi time bomb.",
     "opening_scene": "wheel_closeup",
     "scores": {
      "stop": 8,
      "clarity": 8,
+     "curiosity": 8,
+     "truth": 6
+    }
+   },
+   {
+    "type": "shocking number",
+    "line_en": "Your tyre has an expiry date, and it's only 6 years.",
+    "line_tenglish": "Mee tyre ki expiry date undi. Aaru years matrame.",
+    "opening_scene": "wheel_closeup",
+    "scores": {
+     "stop": 8,
+     "clarity": 9,
      "curiosity": 8,
      "truth": 8
     }
    },
    {
     "type": "myth bust",
-    "line_en": "Who told you to pump the brake? In an ABS car, that's wrong.",
-    "line_tenglish": "Brake pump cheyyamani evaru cheppaaru? ABS car lo adi tappu.",
-    "opening_scene": "brake_skid",
+    "line_en": "Deep tread means a safe tyre? Wrong.",
+    "line_tenglish": "Tread unte tyre safe anukuntunnaaraa? Adi thappu.",
+    "opening_scene": "wheel_closeup",
     "scores": {
      "stop": 8,
-     "clarity": 8,
+     "clarity": 9,
      "curiosity": 7,
      "truth": 9
     }
    },
    {
     "type": "danger",
-    "line_en": "This old brake habit can lengthen your stopping distance.",
-    "line_tenglish": "Ee pata brake habit mee stopping distance ni pedda chestundi.",
+    "line_en": "A 6-year-old tyre can grip badly in the wet, even with perfect tread.",
+    "line_tenglish": "Aaru years tyre, tread bagunna, wet road lo grip ivvadu.",
     "opening_scene": "brake_skid",
     "scores": {
      "stop": 7,
-     "clarity": 6,
-     "curiosity": 6,
+     "clarity": 8,
+     "curiosity": 7,
      "truth": 8
     }
    },
    {
     "type": "curiosity gap",
-    "line_en": "A computer in your car brakes faster than your foot ever could.",
-    "line_tenglish": "Mee car lo computer, mee kaalu kanna fast ga brake veestundi.",
-    "opening_scene": "xray_orbit",
+    "line_en": "Four tiny digits on your tyre reveal if it's dangerous.",
+    "line_tenglish": "Mee tyre meeda naalugu chinna numbers, danger cheptaayi.",
+    "opening_scene": "wheel_closeup",
     "scores": {
-     "stop": 6,
-     "clarity": 5,
-     "curiosity": 8,
-     "truth": 9
-    }
-   },
-   {
-    "type": "visual shock",
-    "line_en": "The wheels are turned, but the car still slides straight. Why?",
-    "line_tenglish": "Steering tippinaa car tiragaledu. Enduku?",
-    "opening_scene": "brake_skid",
-    "scores": {
-     "stop": 8,
+     "stop": 7,
      "clarity": 7,
-     "curiosity": 8,
+     "curiosity": 9,
      "truth": 9
     }
    },
    {
     "type": "direct question",
-    "line_en": "Do you pump the brake in an emergency?",
-    "line_tenglish": "Emergency lo brake pump chestara?",
+    "line_en": "How old is your tyre? You probably don't know.",
+    "line_tenglish": "Mee tyre vayasu entha? Meeku teliyadu.",
     "opening_scene": "wheel_closeup",
     "scores": {
-     "stop": 5,
-     "clarity": 6,
-     "curiosity": 4,
+     "stop": 6,
+     "clarity": 7,
+     "curiosity": 7,
      "truth": 9
     }
    },
    {
     "type": "shocking number",
-    "line_en": "Pump the brake twice, and ABS has already pumped it 30 times.",
-    "line_tenglish": "Meeru rendu saarlu pump cheste, ABS appatike 30 saarlu chesindi.",
-    "opening_scene": "xray_cabin",
+    "line_en": "Tread 100%, but the rubber is already hard as plastic.",
+    "line_tenglish": "Tread 100%, kaani rubber already gattiga ayipoyindi.",
+    "opening_scene": "wheel_closeup",
     "scores": {
      "stop": 7,
-     "clarity": 5,
-     "curiosity": 7,
+     "clarity": 7,
+     "curiosity": 8,
      "truth": 5
     }
    },
    {
-    "type": "myth bust",
-    "line_en": "Your driving school taught you wrong. Don't pump. Press and hold.",
-    "line_tenglish": "Pump cheyyadam tappu. Pedal ni gattiga nokki pattandi.",
+    "type": "danger",
+    "line_en": "Your spare tyre may be too old to use. Check it.",
+    "line_tenglish": "Mee stepney tyre kuda expire avvochu. Chudandi.",
     "opening_scene": "wheel_closeup",
     "scores": {
      "stop": 7,
-     "clarity": 9,
-     "curiosity": 6,
-     "truth": 9
+     "clarity": 8,
+     "curiosity": 7,
+     "truth": 8
     }
    }
   ],
-  "chosen": 0,
-  "promise": "You'll know why you should never pump the brake in an ABS car: the car already pumps it up to 15 times a second. Press hard, hold, and steer.",
-  "aha": "Pumping with your foot fights ABS. The car already does it much faster, so your job is to press hard, hold, and steer.",
-  "takeaway": "In an emergency in an ABS car, press the brake pedal hard and hold it. Feel the pulsing, don't lift off, and steer around the obstacle.",
+  "chosen": 1,
+  "promise": "Tyres expire by age even with deep tread. The viewer will know how to read the 4-digit date code on the sidewall and when to replace the tyre (about 5-6 years).",
+  "aha": "A tyre's danger is set by its birthday, not its tread. The rubber hardens with age, so it grips less, especially on wet roads, and the 4-digit code (week + year) is its birth certificate.",
+  "takeaway": "Today, find the oval DOT box on the sidewall and read the last 4 digits (WWYY). If the tyre is 5-6 years old or more, or has cracks, get it checked and replaced. Check the stepney too.",
   "outline": [
    {
     "job": "hook",
-    "idea": "Your car pumps the brake up to 15 times a second (title: {#15}× PER SECOND).",
+    "idea": "Mee tyre ki expiry date undi, aaru years matrame.",
     "scene": "wheel_closeup",
-    "visual": "Glowing caliper close-up with the counting number title; camera pulls back to the car"
+    "visual": "Wheel close-up with a tread-depth gauge showing deep tread. Title: TYRE {EXPIRY}? and caption."
    },
    {
     "job": "stakes",
-    "idea": "So the old 'pump the brake' advice is out of date for modern cars.",
+    "idea": "Tread bagunna kuda tyre danger avvochu.",
     "scene": "wheel_closeup",
-    "visual": "Title OLD ADVICE with a red label on the pedal"
+    "visual": "Camera pulls back from the wheel to the car. Title: DEEP {TREAD}. Label: wheel_front (green: 'Tread OK')."
    },
    {
     "job": "stakes",
-    "idea": "On NH-65 in the monsoon, a panic stop is where this matters most. Wet roads lock wheels easily.",
+    "idea": "Mee family ee car lo travel chestunnaaru.",
     "scene": "brake_skid",
-    "visual": "Wheels lock, skid marks, red skid label"
+    "visual": "Wet-road hard brake, wheels lock and slide toward the barrier. Title: WET {ROAD}. Label: skid (red)."
    },
    {
     "job": "payoff",
-    "idea": "Without ABS, a locked wheel stops steering, and the car slides straight at the barrier.",
-    "scene": "brake_skid",
-    "visual": "Front wheels turned, car sliding into the barrier, red barrier label"
+    "idea": "Rubber kaalam tho gattiga avutundi, flexibility povadam.",
+    "scene": "xray_orbit",
+    "visual": "X-ray of the wheel, rubber glows then turns stiff. Title: RUBBER {HARDENS}."
    },
    {
     "job": "payoff",
-    "idea": "This is why old drivers learned to pump: they were trying to unlock the wheels by hand.",
-    "scene": "brake_skid",
-    "visual": "Title MANUAL PUMPING"
+    "idea": "Gattiga unna rubber road ni pattukodu, grip taggutundi.",
+    "scene": "xray_orbit",
+    "visual": "Contact patch close-up, grip arrows fade. Title: GRIP {LOST}. Label: wheel_front (red)."
    },
    {
     "job": "rehook",
-    "idea": "But what does ABS do instead?",
-    "scene": "xray_orbit",
-    "visual": "X-ray blueprint of the car, big title WHY?"
+    "idea": "Mari tyre age ela telusukovali? Sidewall meeda code undi.",
+    "scene": "wheel_closeup",
+    "visual": "Zoom onto the sidewall, the DOT oval box lights up. Title style big: {HOW?}."
    },
    {
     "job": "payoff",
-    "idea": "A sensor on each wheel tracks wheel speed all the time.",
-    "scene": "xray_orbit",
-    "visual": "Green sensor and tone_ring labels glow"
-   },
-   {
-    "job": "payoff",
-    "idea": "Sensor wires send the signal to the ECU. It spots a wheel about to lock.",
-    "scene": "xray_orbit",
-    "visual": "ECU label pulses; signal runs along the wires"
-   },
-   {
-    "job": "payoff",
-    "idea": "The ECU tells the valves to release and reapply pressure.",
-    "scene": "xray_brakes",
-    "visual": "Valve and pump labels; brake pressure pulses in the line"
-   },
-   {
-    "job": "rehook",
-    "idea": "The speed is the twist. Bosch says up to 40 times a second, BMW 2-15. Your foot manages maybe 3-4 pumps.",
+    "idea": "DOT ki pakkana last 4 digits chudandi.",
     "scene": "fact_card",
-    "visual": "Cards: UP TO {#40}/SEC (Bosch), UP TO {#15}/SEC (BMW/HowStuffWorks), then YOUR FOOT: ~3"
+    "visual": "Card 1: the code '3219' in large digits. Title: LAST {4} DIGITS."
    },
    {
     "job": "payoff",
-    "idea": "Pump it yourself and you interrupt the computer, so the stop gets longer.",
-    "scene": "xray_cabin",
-    "visual": "Pedal moves up and down, red pedal label, title YOU VS ABS"
+    "idea": "Modati rendu numbers week ni cheptaayi.",
+    "scene": "fact_card",
+    "visual": "Card 2: '32' highlighted = week 32. Title: FIRST 2 = {WEEK}."
    },
    {
     "job": "payoff",
-    "idea": "When ABS acts, the pedal vibrates and you may hear chattering. That's normal.",
-    "scene": "xray_cabin",
-    "visual": "Pedal vibrating, green pedal label, title NORMAL BUZZ"
+    "idea": "Last rendu numbers year ni cheptaayi.",
+    "scene": "fact_card",
+    "visual": "Card 3: '19' highlighted = year 2019. Title: LAST 2 = {YEAR}."
    },
    {
     "job": "rehook",
-    "idea": "Don't lift your foot when it buzzes.",
-    "scene": "xray_cabin",
-    "visual": "Red warning on the pedal, title DON'T LIFT"
+    "idea": "Idhe twist: 5018 ante 2018 lo 50th week tyre.",
+    "scene": "fact_card",
+    "visual": "Cards reset, new example '5018' = week 50, 2018. Title: {TWIST}."
+   },
+   {
+    "job": "payoff",
+    "idea": "Aaru years daatite replace cheyyali (daadaapu).",
+    "scene": "fact_card",
+    "visual": "A big '6 YEARS' count-up, tyre ages. Title: {#6} YEARS. Label: wheel_front (red)."
+   },
+   {
+    "job": "payoff",
+    "idea": "Car companies kuda aaru years chebutaayi, tread tho sambandham ledu.",
+    "scene": "drive_drone",
+    "visual": "Car drives on NH-65 in the monsoon. Title: MONSOON {NH65}."
+   },
+   {
+    "job": "rehook",
+    "idea": "Inka okati: sidewall meeda cracks unte vedi replace cheyyali.",
+    "scene": "wheel_closeup",
+    "visual": "Cracked sidewall close-up. Title: CRACKS = {RISK}. Label: wheel_front (red)."
    },
    {
     "job": "punchline",
-    "idea": "Aha: the computer already pumps far faster than your foot, so your job is to press hard and hold.",
+    "idea": "Aha: tyre danger tread tho kaadu, birthday tho.",
     "scene": "brake_swerve",
-    "visual": "Car brakes hard and swerves around the barrier into the other lane, green skid-free label"
+    "visual": "Car with a new tyre brakes and swerves safely around the barrier. Title: NEW {TYRE}. Label: barrier (green)."
    },
    {
     "job": "takeaway",
-    "idea": "Press hard, hold it, and steer away from the danger.",
-    "scene": "brake_swerve",
-    "visual": "Title PRESS HOLD STEER, pedal and wheel_front labels"
-   },
-   {
-    "job": "takeaway",
-    "idea": "Swift, Creta, Thar: any modern car works this way, and Honda, Nissan and Mazda manuals say the same.",
+    "idea": "Ee roju mee tyre code chudandi, stepney kuda.",
     "scene": "hero_cta",
-    "visual": "Hero shot of the car; manual quote card"
+    "visual": "Hero car shot, hand checks the sidewall code. Title: CHECK {TODAY}."
    },
    {
     "job": "cta",
-    "idea": "Comment question that loops into the hook: Have you ever pumped the brake? Because your car already pumps it up to 15 times a second.",
+    "idea": "Comment: mee tyre vayasu entha? Mee tyre ki expiry date undi.",
     "scene": "hero_cta",
-    "visual": "COMMENT button, then follow end card"
+    "visual": "COMMENT button, then the follow end card. The question flows into the opening line: Mee tyre vayasu entha?"
    }
   ]
  },
  "script": {
-  "topic": "Brake pumping myth with ABS",
-  "youtube_title": "Brake pump cheyyakandi! ABS 15 saarlu kodutundi #Shorts",
-  "description": "ABS car lo brake pump cheste computer ki adda paduthaaru. Gattiga nokki pattandi, steering tippandi.\nPulse rate systemni batti maaruthundi: BMW training doc 2-15 per second, HowStuffWorks up to 15.\n#ABS #BrakeTips #TeluguCars #CarMyths #RoadSafety #Shorts",
+  "topic": "Tyre expiry date: a deep-tread tyre can still be dangerous at 5-6 years old, and the 4-digit DOT code shows its age",
+  "youtube_title": "Mee tyre ki expiry date undi! 🛞 #Shorts",
+  "description": "Tread bagunna kuda tyre 5-6 years tarvaata grip kolpotundi. Sidewall meeda DOT code last 4 digits (WWYY) tho tyre vayasu telusukondi, stepney kuda check cheyyandi.\n#TyreExpiry #DOTCode #CarTips #TeluguCars #Tyres #Shorts",
   "hook_score": 8,
   "scorecard": {
    "hook": 8,
    "stakes": 8,
    "rehooks": 8,
    "payoff": 8,
-   "specificity": 8,
+   "specificity": 7,
    "loop": 9
   },
   "predicted_retention_risks": [
-   "Beats 8-10 (sensor, ECU, valves) are a technical chain. The twist at beat 11 has to arrive fast, and the X-ray visuals have to change every beat.",
-   "The fact_card beats (11-12) are number-heavy. The line 'Mee kaalu antha fast ga pump cheyyaledu' is a soft claim, so it is less punchy than a hard figure."
+   "Beats 10-13 (fact_card) are a run of number explanations. Beat 13 (the 5018 twist) has to carry attention through them, and the 'week/year' decoding could feel like a lesson.",
+   "Beat 15 (drive_drone, NH-65) is the calmest visual and is a generic claim. It has to be cut fast or the viewer may swipe before the cracks re-hook."
   ],
   "facts": [
    {
-    "claim": "BMW ABS training document: the ABS pulsing rate is 2-15 times per second.",
-    "source": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST056%20Chassis%20Dynamics%20%28Archive%201%29/02%2520ABS%2520Fundamentals%25201-20-03.pdf"
+    "claim": "The last 4 digits of the DOT code give the manufacture date: first two digits are the week, last two are the year. For example, 1116 means week 11 of 2016.",
+    "source": "https://ag-safety.extension.org/?p=391"
    },
    {
-    "claim": "Some ABS systems can cycle up to 15 times per second. Wheel speed sensors feed the ECU, and the valves hold, release and reapply pressure faster than a driver can.",
-    "source": "https://science.howstuffworks.com/anti-lock-brake.htm"
+    "claim": "Apollo Tyres India says rubber hardens over time and loses flexibility and grip, with less traction especially in wet conditions. Oxygen, heat, UV and ozone drive the ageing.",
+    "source": "https://www.apollotyres.com/en-in/stories/blogs/tyre-guides/why-tyre-age-important/"
    },
    {
-    "claim": "Honda owner's manual: never pump the brake pedal. The pedal may pulsate slightly when ABS is working.",
-    "source": "https://www.honda.ca/Content/ownermanuals/htmlPublication/a7354496a48d4610286a7a2f261086de020a____/20180926/GUID-B610DADA-3A66-4AF0-A725-B34217550F94.html"
+    "claim": "Apollo's blog puts the replacement window at about 5-6 years from the manufacture date, and says visible sidewall cracks mean replace now.",
+    "source": "https://www.apollotyres.com/en-in/stories/blogs/tyre-guides/car-tyres-expiry-date/"
    },
    {
-    "claim": "Nissan Juke 2024 manual: apply firm, steady pressure and do not pump the brakes. Pumping may increase stopping distance.",
-    "source": "https://www.nissan.ie/ownership/car-owner-manual/manuals/iom/juke/0f16/e1/2024/using-system-1.shtml"
+    "claim": "Kia's owner's manual recommends replacing tyres after about 6 years of normal service, even if the tread looks fine. Hot climates and heavy loads can speed up the ageing.",
+    "source": "https://www.kia.com/content/dam/kia2/in/en/content/new-seltos-manual/topics/t00676.html"
    },
    {
-    "claim": "Mazda CX-3 manual: slight pedal vibration and chattering noise are normal. Keep the pedal pressed without pumping.",
-    "source": "https://owners-manual.mazda.com/gen/en/2016/cx-3_en/contents/05060100.html"
-   },
-   {
-    "claim": "Bosch's '40 times a second' figure is DROPPED from the script. It came only from a search snippet and I could not open the page to confirm it. The script uses the 'up to 15' figure, which two sources support. The '3-4 pumps by foot' estimate is also dropped, because it has no source.",
-    "source": "https://bosch-mobility.com/en/solutions/driving-safety/antilock-braking-system/"
+    "claim": "In India, an MRF code of 5018 means the 50th week of 2018. Apollo and other brands use the same week-and-year format.",
+    "source": "https://www.apollotyres.com/en-in/stories/blogs/tyre-guides/how-old-should-tyres-be-before-replacement"
    }
   ],
   "beats": [
@@ -377,92 +363,502 @@
       "Mee"
      ],
      [
-      "car",
-      "car"
-     ],
-     [
-      "brake",
-      "brake"
-     ],
-     [
-      "ని",
-      "ni"
-     ],
-     [
-      "second",
-      "second"
+      "tyre",
+      "tyre"
      ],
      [
       "కి",
       "ki"
      ],
      [
-      "15",
-      "15"
+      "expiry",
+      "expiry"
      ],
      [
-      "సార్లు",
-      "saarlu"
+      "date",
+      "date"
      ],
      [
-      "కొడుతుంది",
-      "kodutundi"
+      "ఉంది",
+      "undi"
      ]
     ],
     "title": {
-     "text": "UP TO {#15}× A SECOND",
-     "sub": "brake pulses",
+     "text": "TYRE {EXPIRY}?",
+     "sub": "",
      "style": ""
     },
     "label": {
-     "text": "BRAKE CALIPER",
-     "kind": "",
-     "target": "caliper"
+     "text": "DEEP TREAD",
+     "kind": "green",
+     "target": "wheel_front"
     },
-    "retention": "Hook: a shocking number on the most striking frame. It works on mute."
+    "retention": "Hook: a surprising claim that a tyre expires, shown on a striking close-up of a deep-tread tyre."
    },
    {
     "scene": "wheel_closeup",
     "words": [
      [
-      "brake",
-      "Brake"
+      "Tread",
+      "Tread"
      ],
      [
-      "pump",
-      "pump"
+      "full",
+      "full"
      ],
      [
-      "చెయ్యి",
-      "cheyyi"
+      "ఉన్నా",
+      "unna"
      ],
      [
-      "అని",
-      "ani"
+      "danger",
+      "danger"
      ],
      [
-      "చెప్పారు",
-      "chepparu"
-     ],
-     [
-      "కదా",
-      "kada"
+      "అవ్వచ్చు",
+      "avvochu"
      ]
     ],
     "title": {
-     "text": "OLD {ADVICE}",
+     "text": "DEEP {TREAD}",
+     "sub": "still unsafe",
+     "style": ""
+    },
+    "retention": "Myth contrast: good tread does not mean a safe tyre."
+   },
+   {
+    "scene": "brake_skid",
+    "words": [
+     [
+      "Wet",
+      "Wet"
+     ],
+     [
+      "road",
+      "road"
+     ],
+     [
+      "లో",
+      "lo"
+     ],
+     [
+      "brake",
+      "brake"
+     ],
+     [
+      "కొడితే",
+      "kodithe"
+     ],
+     [
+      "slide",
+      "slide"
+     ],
+     [
+      "అవుతుంది",
+      "avutundi"
+     ]
+    ],
+    "title": {
+     "text": "WET {ROAD}",
      "sub": "",
      "style": ""
     },
     "label": {
-     "text": "DON'T PUMP",
+     "text": "SKID",
      "kind": "red",
-     "target": "pedal"
+     "target": "skid"
     },
-    "retention": "Stakes: challenges a belief the viewer already holds."
+    "retention": "Stakes: a dramatic skid shows the real risk."
    },
    {
     "scene": "brake_skid",
+    "words": [
+     [
+      "మీ",
+      "Mee"
+     ],
+     [
+      "family",
+      "family"
+     ],
+     [
+      "కూడా",
+      "kuda"
+     ],
+     [
+      "ఆ",
+      "aa"
+     ],
+     [
+      "car",
+      "car"
+     ],
+     [
+      "లో",
+      "lo"
+     ],
+     [
+      "ఉండొచ్చు",
+      "undochu"
+     ]
+    ],
+    "title": {
+     "text": "YOUR {FAMILY}",
+     "sub": "",
+     "style": ""
+    },
+    "retention": "Personal stakes: the risk is to the viewer's own family."
+   },
+   {
+    "scene": "xray_orbit",
+    "words": [
+     [
+      "కాలం",
+      "kaalam"
+     ],
+     [
+      "తో",
+      "tho"
+     ],
+     [
+      "rubber",
+      "rubber"
+     ],
+     [
+      "గట్టిగా",
+      "gattiga"
+     ],
+     [
+      "అవుతుంది",
+      "avutundi"
+     ]
+    ],
+    "title": {
+     "text": "RUBBER {HARDENS}",
+     "sub": "",
+     "style": ""
+    },
+    "retention": "Payoff 1: the cause. The rubber glows, then turns stiff."
+   },
+   {
+    "scene": "xray_orbit",
+    "words": [
+     [
+      "Heat",
+      "Heat"
+     ],
+     [
+      "UV",
+      "UV"
+     ],
+     [
+      "oxygen",
+      "oxygen"
+     ],
+     [
+      "కూడా",
+      "kuda"
+     ],
+     [
+      "పని",
+      "pani"
+     ],
+     [
+      "చేస్తాయి",
+      "chestayi"
+     ]
+    ],
+    "title": {
+     "text": "HEAT, {UV}, OXYGEN",
+     "sub": "",
+     "style": ""
+    },
+    "retention": "Why it ages: three causes in a list, matching the Apollo source."
+   },
+   {
+    "scene": "xray_orbit",
+    "words": [
+     [
+      "గట్టిగా",
+      "gattiga"
+     ],
+     [
+      "ఉన్న",
+      "unna"
+     ],
+     [
+      "rubber",
+      "rubber"
+     ],
+     [
+      "road",
+      "road"
+     ],
+     [
+      "ని",
+      "ni"
+     ],
+     [
+      "పట్టుకోదు",
+      "pattukodu"
+     ]
+    ],
+    "title": {
+     "text": "GRIP {LOST}",
+     "sub": "",
+     "style": ""
+    },
+    "label": {
+     "text": "LESS GRIP",
+     "kind": "red",
+     "target": "wheel_front"
+    },
+    "retention": "Consequence: hard rubber means less traction. The contact-patch arrows fade."
+   },
+   {
+    "scene": "wheel_closeup",
+    "words": [
+     [
+      "మరి",
+      "Mari"
+     ],
+     [
+      "tyre",
+      "tyre"
+     ],
+     [
+      "వయసు",
+      "vayasu"
+     ],
+     [
+      "ఎలా",
+      "ela"
+     ],
+     [
+      "తెలుస్తుంది",
+      "telustundi"
+     ]
+    ],
+    "title": {
+     "text": "{HOW?}",
+     "sub": "",
+     "style": "big"
+    },
+    "retention": "Re-hook 1: a question the viewer can't answer."
+   },
+   {
+    "scene": "wheel_closeup",
+    "words": [
+     [
+      "Sidewall",
+      "Sidewall"
+     ],
+     [
+      "మీద",
+      "meeda"
+     ],
+     [
+      "DOT",
+      "DOT"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "చూడండి",
+      "chudandi"
+     ]
+    ],
+    "title": {
+     "text": "DOT {CODE}",
+     "sub": "",
+     "style": ""
+    },
+    "retention": "Reveal: zoom onto the sidewall, where the DOT oval lights up."
+   },
+   {
+    "scene": "fact_card",
+    "words": [
+     [
+      "Last",
+      "Last"
+     ],
+     [
+      "నాలుగు",
+      "naalugu"
+     ],
+     [
+      "numbers",
+      "numbers"
+     ],
+     [
+      "చూడండి",
+      "chudandi"
+     ]
+    ],
+    "title": {
+     "text": "LAST {4} DIGITS",
+     "sub": "",
+     "style": ""
+    },
+    "card": {
+     "big": "3219",
+     "text": "the date code"
+    },
+    "retention": "Payoff: a clear, visual card shows what to read."
+   },
+   {
+    "scene": "fact_card",
+    "words": [
+     [
+      "మొదటి",
+      "Modati"
+     ],
+     [
+      "రెండు",
+      "rendu"
+     ],
+     [
+      "numbers",
+      "numbers"
+     ],
+     [
+      "week",
+      "week"
+     ]
+    ],
+    "title": {
+     "text": "{WEEK} FIRST",
+     "sub": "",
+     "style": ""
+    },
+    "card": {
+     "big": "32",
+     "text": "week 32"
+    },
+    "retention": "Decode step 1: the first two digits are the week."
+   },
+   {
+    "scene": "fact_card",
+    "words": [
+     [
+      "Last",
+      "Last"
+     ],
+     [
+      "రెండు",
+      "rendu"
+     ],
+     [
+      "numbers",
+      "numbers"
+     ],
+     [
+      "year",
+      "year"
+     ]
+    ],
+    "title": {
+     "text": "{YEAR} LAST",
+     "sub": "",
+     "style": ""
+    },
+    "card": {
+     "big": "19",
+     "text": "year 2019"
+    },
+    "retention": "Decode step 2: the last two digits are the year."
+   },
+   {
+    "scene": "fact_card",
+    "words": [
+     [
+      "ఇదే",
+      "Idhe"
+     ],
+     [
+      "twist",
+      "twist"
+     ],
+     [
+      "5018",
+      "5018"
+     ],
+     [
+      "అంటే",
+      "ante"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "లో",
+      "lo"
+     ],
+     [
+      "50th",
+      "50th"
+     ],
+     [
+      "week",
+      "week"
+     ]
+    ],
+    "title": {
+     "text": "{TWIST}",
+     "sub": "MRF example",
+     "style": ""
+    },
+    "card": {
+     "big": "5018",
+     "text": "week 50, 2018"
+    },
+    "retention": "Re-hook 2: a concrete Indian example (MRF) that tests the viewer's understanding."
+   },
+   {
+    "scene": "fact_card",
+    "words": [
+     [
+      "ఐదు",
+      "Aidu"
+     ],
+     [
+      "ఆరు",
+      "aaru"
+     ],
+     [
+      "years",
+      "years"
+     ],
+     [
+      "కి",
+      "ki"
+     ],
+     [
+      "replace",
+      "replace"
+     ],
+     [
+      "చేయండి",
+      "cheyyandi"
+     ]
+    ],
+    "title": {
+     "text": "{#6} YEARS",
+     "sub": "5-6 years, as a rough guide",
+     "style": ""
+    },
+    "label": {
+     "text": "REPLACE",
+     "kind": "red",
+     "target": "wheel_front"
+    },
+    "retention": "The number payoff: a clear 5-6 year rule that answers the hook."
+   },
+   {
+    "scene": "drive_drone",
     "words": [
      [
       "Monsoon",
@@ -481,634 +877,166 @@
       "meeda"
      ],
      [
-      "panic",
-      "panic"
+      "grip",
+      "grip"
      ],
      [
-      "brake",
-      "brake"
+      "ఏ",
+      "ye"
+     ],
+     [
+      "life",
+      "life"
      ]
     ],
     "title": {
-     "text": "WET {ROAD}",
-     "sub": "NH-65",
+     "text": "MONSOON {NH65}",
+     "sub": "",
      "style": ""
     },
-    "label": {
-     "text": "SKID",
-     "kind": "red",
-     "target": "skid"
-    },
-    "retention": "Stakes: a real Indian road and a danger the viewer can picture."
+    "retention": "Indian context: grip matters most on a wet highway."
    },
    {
-    "scene": "brake_skid",
+    "scene": "wheel_closeup",
     "words": [
      [
-      "Wheel",
-      "Wheel"
+      "Sidewall",
+      "Sidewall"
      ],
      [
-      "lock",
-      "lock"
+      "cracks",
+      "cracks"
      ],
      [
-      "అయితే",
-      "aithe"
+      "ఉంటే",
+      "unte"
      ],
      [
-      "steering",
-      "steering"
+      "వెంటనే",
+      "ventane"
      ],
      [
-      "పని",
-      "pani"
-     ],
-     [
-      "చేయదు",
-      "cheyyadu"
+      "మార్చండి",
+      "maarchandi"
      ]
     ],
     "title": {
-     "text": "LOCKED {WHEEL}",
+     "text": "CRACKS? {REPLACE}",
      "sub": "",
      "style": ""
     },
     "label": {
-     "text": "BARRIER",
+     "text": "CRACKS",
      "kind": "red",
+     "target": "wheel_front"
+    },
+    "retention": "Re-hook 3: a second warning sign the viewer can check without reading the code."
+   },
+   {
+    "scene": "brake_swerve",
+    "words": [
+     [
+      "Danger",
+      "Danger"
+     ],
+     [
+      "tread",
+      "tread"
+     ],
+     [
+      "తో",
+      "tho"
+     ],
+     [
+      "కాదు",
+      "kaadu"
+     ],
+     [
+      "tyre",
+      "tyre"
+     ],
+     [
+      "birthday",
+      "birthday"
+     ],
+     [
+      "తో",
+      "tho"
+     ]
+    ],
+    "title": {
+     "text": "NEW {TYRE}",
+     "sub": "",
+     "style": ""
+    },
+    "label": {
+     "text": "SAFE",
+     "kind": "green",
      "target": "barrier"
     },
-    "retention": "Payoff: the problem without ABS."
+    "retention": "Aha punchline: the car swerves safely, and the one-line rule of age over tread."
    },
    {
-    "scene": "brake_skid",
+    "scene": "hero_cta",
     "words": [
      [
-      "car",
-      "Car"
+      "ఈ",
+      "Ee"
      ],
      [
-      "సరిగ్గా",
-      "sidha"
+      "రోజు",
+      "roju"
      ],
      [
-      "barrier",
-      "barrier"
+      "stepney",
+      "stepney"
      ],
      [
-      "కి",
-      "ki"
+      "code",
+      "code"
      ],
      [
-      "వెళ్తుంది",
-      "velthundi"
+      "కూడా",
+      "kuda"
+     ],
+     [
+      "చూడండి",
+      "chudandi"
      ]
     ],
     "title": {
-     "text": "NO {STEERING}",
+     "text": "CHECK {TODAY}",
      "sub": "",
      "style": ""
     },
-    "retention": "Payoff: peak drama. The car slides straight."
+    "retention": "Takeaway: one action for tomorrow, including the spare."
    },
    {
-    "scene": "brake_skid",
-    "words": [
-     [
-      "అందుకే",
-      "Anduke"
-     ],
-     [
-      "పాత",
-      "pata"
-     ],
-     [
-      "drivers",
-      "drivers"
-     ],
-     [
-      "pump",
-      "pump"
-     ],
-     [
-      "చేసేవాళ్ళు",
-      "chesevaallu"
-     ]
-    ],
-    "title": {
-     "text": "MANUAL {PUMPING}",
-     "sub": "",
-     "style": ""
-    },
-    "retention": "Payoff: explains where the myth came from."
-   },
-   {
-    "scene": "xray_orbit",
-    "words": [
-     [
-      "కానీ",
-      "Kaani"
-     ],
-     [
-      "ABS",
-      "ABS"
-     ],
-     [
-      "ఏం",
-      "em"
-     ],
-     [
-      "చేస్తుంది",
-      "chestundi"
-     ]
-    ],
-    "title": {
-     "text": "{WHY?}",
-     "sub": "",
-     "style": "big"
-    },
-    "retention": "Re-hook 1: a question the viewer can't answer in their head."
-   },
-   {
-    "scene": "xray_orbit",
-    "words": [
-     [
-      "ప్రతి",
-      "Prathi"
-     ],
-     [
-      "wheel",
-      "wheel"
-     ],
-     [
-      "కి",
-      "ki"
-     ],
-     [
-      "ఒక",
-      "oka"
-     ],
-     [
-      "sensor",
-      "sensor"
-     ],
-     [
-      "ఉంటుంది",
-      "untundi"
-     ]
-    ],
-    "title": {
-     "text": "WHEEL {SENSOR}",
-     "sub": "",
-     "style": ""
-    },
-    "label": {
-     "text": "SENSOR",
-     "kind": "green",
-     "target": "sensor"
-    },
-    "retention": "Payoff: step 1 of the chain."
-   },
-   {
-    "scene": "xray_orbit",
-    "words": [
-     [
-      "Wheel",
-      "Wheel"
-     ],
-     [
-      "lock",
-      "lock"
-     ],
-     [
-      "అవబోతుంటే",
-      "avvabothunte"
-     ],
-     [
-      "ECU",
-      "ECU"
-     ],
-     [
-      "కి",
-      "ki"
-     ],
-     [
-      "చెప్తుంది",
-      "cheptundi"
-     ]
-    ],
-    "title": {
-     "text": "THE {ECU}",
-     "sub": "",
-     "style": ""
-    },
-    "label": {
-     "text": "ECU",
-     "kind": "",
-     "target": "ecu"
-    },
-    "retention": "Payoff: step 2, where the signal goes."
-   },
-   {
-    "scene": "xray_brakes",
-    "words": [
-     [
-      "Valves",
-      "Valves"
-     ],
-     [
-      "pressure",
-      "pressure"
-     ],
-     [
-      "వదిలేసి",
-      "vadilesi"
-     ],
-     [
-      "మళ్ళీ",
-      "malli"
-     ],
-     [
-      "పెంచుతాయి",
-      "penchutayi"
-     ]
-    ],
-    "title": {
-     "text": "RELEASE, {REAPPLY}",
-     "sub": "",
-     "style": ""
-    },
-    "label": {
-     "text": "VALVE",
-     "kind": "",
-     "target": "valve"
-    },
-    "retention": "Payoff: step 3. The pressure pulses are shown."
-   },
-   {
-    "scene": "fact_card",
-    "words": [
-     [
-      "ఇదే",
-      "Idhe"
-     ],
-     [
-      "twist",
-      "twist"
-     ],
-     [
-      "second",
-      "second"
-     ],
-     [
-      "కి",
-      "ki"
-     ],
-     [
-      "15",
-      "15"
-     ],
-     [
-      "వరకు",
-      "varaku"
-     ]
-    ],
-    "title": {
-     "text": "UP TO {#15}/SEC",
-     "sub": "",
-     "style": ""
-    },
-    "card": {
-     "big": "2-15",
-     "text": "pulses per second (BMW training doc)"
-    },
-    "retention": "Re-hook 2: the twist, with a number."
-   },
-   {
-    "scene": "fact_card",
+    "scene": "hero_cta",
     "words": [
      [
       "మీ",
       "Mee"
      ],
      [
-      "కాలు",
-      "kaalu"
+      "tyre",
+      "tyre"
      ],
      [
-      "అంత",
-      "antha"
+      "వయసు",
+      "vayasu"
      ],
      [
-      "fast",
-      "fast"
-     ],
-     [
-      "గా",
-      "ga"
-     ],
-     [
-      "pump",
-      "pump"
-     ],
-     [
-      "చేయలేదు",
-      "cheyyaledu"
+      "ఎంత",
+      "entha"
      ]
     ],
     "title": {
-     "text": "YOUR {FOOT}",
+     "text": "{COMMENT} NOW",
      "sub": "",
      "style": ""
     },
-    "card": {
-     "big": "UP TO 15",
-     "text": "ABS pulses per second (HowStuffWorks)"
-    },
-    "retention": "Contrast: the foot is far slower than the computer."
-   },
-   {
-    "scene": "xray_cabin",
-    "words": [
-     [
-      "మీరు",
-      "Meeru"
-     ],
-     [
-      "pump",
-      "pump"
-     ],
-     [
-      "చేస్తే",
-      "cheste"
-     ],
-     [
-      "computer",
-      "computer"
-     ],
-     [
-      "ని",
-      "ni"
-     ],
-     [
-      "ఆపేస్తారు",
-      "aapestharu"
-     ]
-    ],
-    "title": {
-     "text": "YOU VS {ABS}",
-     "sub": "",
-     "style": ""
-    },
-    "label": {
-     "text": "PEDAL",
-     "kind": "red",
-     "target": "pedal"
-    },
-    "retention": "Payoff: pumping fights the system."
-   },
-   {
-    "scene": "xray_cabin",
-    "words": [
-     [
-      "Pump",
-      "Pump"
-     ],
-     [
-      "చేస్తే",
-      "cheste"
-     ],
-     [
-      "stopping",
-      "stopping"
-     ],
-     [
-      "distance",
-      "distance"
-     ],
-     [
-      "పెరగొచ్చు",
-      "peragochchu"
-     ]
-    ],
-    "title": {
-     "text": "LONGER {STOP}",
-     "sub": "Nissan manual",
-     "style": ""
-    },
-    "label": {
-     "text": "PEDAL",
-     "kind": "red",
-     "target": "pedal"
-    },
-    "retention": "Payoff: the stakes, backed by a manufacturer manual."
-   },
-   {
-    "scene": "xray_cabin",
-    "words": [
-     [
-      "Pedal",
-      "Pedal"
-     ],
-     [
-      "vibrate",
-      "vibrate"
-     ],
-     [
-      "అయితే",
-      "aithe"
-     ],
-     [
-      "అది",
-      "adi"
-     ],
-     [
-      "normal",
-      "normal"
-     ]
-    ],
-    "title": {
-     "text": "NORMAL {BUZZ}",
-     "sub": "",
-     "style": ""
-    },
-    "label": {
-     "text": "PEDAL",
-     "kind": "green",
-     "target": "pedal"
-    },
-    "retention": "Payoff: removes the fear of the vibration."
-   },
-   {
-    "scene": "xray_cabin",
-    "words": [
-     [
-      "అప్పుడు",
-      "Appudu"
-     ],
-     [
-      "కాలు",
-      "kaalu"
-     ],
-     [
-      "తీయకండి",
-      "theeyakandi"
-     ]
-    ],
-    "title": {
-     "text": "DON'T {LIFT}",
-     "sub": "",
-     "style": ""
-    },
-    "label": {
-     "text": "PEDAL",
-     "kind": "red",
-     "target": "pedal"
-    },
-    "retention": "Re-hook 3: a sharp warning."
-   },
-   {
-    "scene": "brake_swerve",
-    "words": [
-     [
-      "computer",
-      "Computer"
-     ],
-     [
-      "pump",
-      "pump"
-     ],
-     [
-      "చేస్తుంది",
-      "chestundi"
-     ],
-     [
-      "మీరు",
-      "meeru"
-     ],
-     [
-      "గట్టిగా",
-      "gattiga"
-     ],
-     [
-      "నొక్కండి",
-      "nokkandi"
-     ]
-    ],
-    "title": {
-     "text": "LET ABS {WORK}",
-     "sub": "",
-     "style": ""
-    },
-    "label": {
-     "text": "NO SKID",
-     "kind": "green",
-     "target": "skid"
-    },
-    "retention": "Punchline: the aha, with the swerve payoff visual."
-   },
-   {
-    "scene": "brake_swerve",
-    "words": [
-     [
-      "నొక్కి",
-      "Nokki"
-     ],
-     [
-      "పట్టండి",
-      "pattandi"
-     ],
-     [
-      "steering",
-      "steering"
-     ],
-     [
-      "తిప్పండి",
-      "tippandi"
-     ]
-    ],
-    "title": {
-     "text": "PRESS HOLD {STEER}",
-     "sub": "",
-     "style": ""
-    },
-    "label": {
-     "text": "WHEEL",
-     "kind": "green",
-     "target": "wheel_front"
-    },
-    "retention": "Takeaway they can use tomorrow."
-   },
-   {
-    "scene": "hero_cta",
-    "words": [
-     [
-      "Swift",
-      "Swift"
-     ],
-     [
-      "Creta",
-      "Creta"
-     ],
-     [
-      "Thar",
-      "Thar"
-     ],
-     [
-      "అన్నీ",
-      "anni"
-     ],
-     [
-      "ఇలాగే",
-      "ilaage"
-     ]
-    ],
-    "title": {
-     "text": "ANY MODERN {CAR}",
-     "sub": "Honda, Nissan, Mazda agree",
-     "style": ""
-    },
-    "retention": "Specifics: cars people own, with manuals as proof."
-   },
-   {
-    "scene": "hero_cta",
-    "words": [
-     [
-      "మీరు",
-      "Meeru"
-     ],
-     [
-      "ఎప్పుడైనా",
-      "eppudaina"
-     ],
-     [
-      "pump",
-      "pump"
-     ],
-     [
-      "చేశారా",
-      "chesara"
-     ],
-     [
-      "ఎందుకంటే",
-      "endukante"
-     ],
-     [
-      "మీ",
-      "mee"
-     ],
-     [
-      "car",
-      "car"
-     ]
-    ],
-    "title": {
-     "text": "{COMMENT} BELOW",
-     "sub": "",
-     "style": ""
-    },
-    "retention": "Loop: the comment question flows into beat 1 ('brake ni second ki 15 saarlu kodutundi')."
+    "retention": "Loop and CTA: the question flows back into 'Mee tyre ki expiry date undi.'"
    }
   ]
  }
