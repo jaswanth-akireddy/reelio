@@ -1,6 +1,6 @@
 {
- "stage": "await_script",
- "tg_offset": 437498534,
+ "stage": "await_publish",
+ "tg_offset": 437498535,
  "ideas": [
   {
    "topic": "Brake fluid boils",
@@ -82,7 +82,7 @@
   "why": "They can go and check their own car in 10 seconds. It is a hidden fact on something they own, so it is easy to share in the family group.",
   "total": 31
  },
- "release": "video-45026544339",
+ "release": "video-46544116800",
  "plan": {
   "facts": [
    {
